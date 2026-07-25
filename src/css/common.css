@@ -1,0 +1,166 @@
+body {
+  font-size: 14px;
+  font-family: "RobotoDraft", "Hiragino Kaku Gothic ProN", sans-serif;
+  background-color: #eee;
+  min-height: 100vh;
+  position: relative;
+}
+
+section {
+  width: 90% !important;
+  max-width: 1120px;
+  margin: auto;
+  padding-bottom: 100px;
+}
+
+#header {
+  position: relative;
+}
+
+#header .header {
+  overflow: hidden;
+  height: 400px;
+}
+
+#header img {
+  width: 100%;
+}
+
+#header p {
+  position: absolute;
+  text-align: center;
+  font-weight: bold;
+  font-size: 6vw;
+  width: 100%;
+  margin-top: 1em;
+}
+
+@media (max-width: 576px) {
+  body {
+    font-size: 12px;
+  }
+}
+
+.rotate-90 {
+  transform: rotate(90deg);
+}
+
+.indent-1 {
+  padding-left: 1em;
+}
+
+.indent-2 {
+  padding-left: 2em;
+}
+
+.indent-3 {
+  padding-left: 3em;
+}
+
+.indent-4 {
+  padding-left: 4em;
+}
+
+.indent-5 {
+  padding-left: 5em;
+}
+
+.width-10 {
+  width: 10%;
+}
+
+.width-20 {
+  width: 20%;
+}
+
+.width-30 {
+  width: 30%;
+}
+
+.width-40 {
+  width: 40%;
+}
+
+.width-50 {
+  width: 50%;
+}
+
+.width-60 {
+  width: 60%;
+}
+
+.width-70 {
+  width: 70%;
+}
+
+.width-80 {
+  width: 80%;
+}
+
+.width-90 {
+  width: 90%;
+}
+
+.width-100 {
+  width: 100%;
+}
+
+.min-h-100 {
+  min-height: 100px;
+}
+
+.min-h-150 {
+  min-height: 150px;
+}
+
+.min-h-200 {
+  min-height: 200px;
+}
+
+.js-fadein {
+  opacity: 0;
+  transform: translateY(50px);
+  transition: .8s;
+}
+
+.js-show {
+  opacity: 1;
+  transform: translate(0, 0);
+}
+
+.js-switch-hide {
+  display: none;
+}
+
+.fade-in-right {
+  animation: fadeInRight .5s ease-in forwards;
+}
+
+@keyframes fadeInRight {
+  from {
+    opacity: 0;
+    transform: translateX(50px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+#footer {
+  position: absolute;
+  bottom: 0;
+  width: 100%;
+}
+
+#footer .inner {
+  padding: 1em 0;
+  background-color: #555;
+}
+
+#footer .inner span {
+  color: #fff;
+}
+
+/*# sourceMappingURL=common.css.map */
