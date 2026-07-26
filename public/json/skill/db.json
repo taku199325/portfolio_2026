@@ -1,0 +1,26 @@
+[
+  {
+    "name": "PostgreSQL",
+    "exp_year": 1.0,
+    "exp_rank": 3,
+    "rewarks": "開発環境を１から構築した経験あり"
+  },
+  {
+    "name": "oracle",
+    "exp_year": 5.5,
+    "exp_rank": 2,
+    "rewarks": "調べながらであれば作業可能"
+  },
+  {
+    "name": "SQLServer",
+    "exp_year": 0.5,
+    "exp_rank": 2,
+    "rewarks": "調べながらであれば作業可能"
+  },
+  {
+    "name": "MySQL",
+    "exp_year": 0.5,
+    "exp_rank": 1,
+    "rewarks": "ポートフォリオ作成に使用"
+  }
+]

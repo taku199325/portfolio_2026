@@ -1,6 +1,6 @@
 import {  } from 'react'
 import {} from 'react-bootstrap';
-const myiconSrc = '/img/myicon.png';
+const myiconSrc = '/img/myicon.jpg';
 
 function Profile() {
   const getCurrentAge = () => {
@@ -27,7 +27,7 @@ function Profile() {
 				</div>
 			</div>
 			<div className="col-12 col-md-6 mb-3">
-				<p>2016年大阪工業大学工学部ロボット工学科卒業</p>
+				<p>2016年大阪の理系の大学の工学部卒業</p>
 				<p>大学の研究でpythonを用いた機械学習のプログラムに携わり、<br/>
 					プログラミングに興味を持つ</p>
 				<p>新卒で約2年ほど電気電子関係の会社に勤めていたが、<br/>
@@ -37,8 +37,9 @@ function Profile() {
 				<p>約4年ほど勤めていたが、３回目の現場異動で申請作業と<br/>
 					Excelの書式チェックがメイン作業の現場に配属され、<br/>
 					「これでは技術向上が望めないのでは？」と思いもう一度転職を決意</p>
-				<p>現在は現場を自由に選べるSESに転職し、<br/>
-				そこで経験を詰みながらフリーランスエンジニアを目指している</p>
+				<p>次に現場を自由に選べるSESに転職し、<br/>
+				そこでさまざまな言語、フレームワーク、インフラの経験を積んだ</p>
+				<p>約4年間SESで実績を積み、現在はフリーランスとして活動中</p>
 			</div>
 		</div>
 	</section>

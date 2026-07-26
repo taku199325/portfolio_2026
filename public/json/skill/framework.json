@@ -1,0 +1,38 @@
+[
+  {
+    "name": "Springboot",
+    "exp_year": 2.0,
+    "exp_rank": 5,
+    "rewarks": "ポートフォリオ作成に使用"
+  },
+  {
+    "name": ".NET Framework",
+    "exp_year": 2.0,
+    "exp_rank": 4,
+    "rewarks": "開発環境を１から構築した経験あり"
+  },
+  {
+    "name": "react",
+    "exp_year": 0.5,
+    "exp_rank": 4,
+    "rewarks": "通常業務に問題なし"
+  },
+  {
+    "name": "thymeleaf",
+    "exp_year": 2.0,
+    "exp_rank": 3,
+    "rewarks": "通常運用に問題なし"
+  },
+  {
+    "name": "bootstrap",
+    "exp_year": 1.0,
+    "exp_rank": 2,
+    "rewarks": ""
+  },
+  {
+    "name": "jquery",
+    "exp_year": 1.5,
+    "exp_rank": 3,
+    "rewarks": ""
+  }
+]

@@ -2,7 +2,6 @@ import { useEffect, useState } from 'react'
 import {} from 'react-bootstrap';
 
 type SkillItem = {
-	skill_type: string;
 	name: string;
 	exp_year: number;
 	exp_rank: number;
@@ -10,16 +9,34 @@ type SkillItem = {
 };
 
 function Skill() {
-	const [skills, setSkills] = useState<SkillItem[]>([]);
+	const [skillsByType, setSkillsByType] = useState<Record<string, SkillItem[]>>({});
 
 	useEffect(() => {
-		fetch('/json/skill.json')
-			.then((res) => res.json())
-			.then((data) => setSkills(data as SkillItem[]))
+		const skillFiles: Record<string, string> = {
+			'0': '/json/skill/language.json',
+			'1': '/json/skill/framework.json',
+			'2': '/json/skill/db.json',
+			'3': '/json/skill/infra.json',
+			'4': '/json/skill/qualificationIT.json',
+			'5': '/json/skill/qualificationOther.json',
+			'9': '/json/skill/other.json',
+		};
+
+		Promise.all(
+			Object.entries(skillFiles).map(([type, filePath]) =>
+				fetch(filePath)
+					.then((res) => res.json())
+					.then((data) => [type, data as SkillItem[]] as const)
+			)
+		)
+			.then((results) => {
+				const nextSkillsByType = Object.fromEntries(results) as Record<string, SkillItem[]>;
+				setSkillsByType(nextSkillsByType);
+			})
 			.catch(console.error);
 	}, []);
 
-	const getListByType = (type: string) => skills.filter((s) => s.skill_type === type);
+	const getListByType = (type: string) => skillsByType[type] ?? [];
 
 	const languageList = getListByType('0'); // 言語
 	const frameworkList = getListByType('1'); // フレームワーク

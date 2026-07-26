@@ -1,0 +1,44 @@
+[
+  {
+    "name": "java",
+    "exp_year": 5.0,
+    "exp_rank": 5,
+    "rewarks": "通常使用に問題なし。ソースコードレビュー経験あり"
+  },
+  {
+    "name": "SQL",
+    "exp_year": 5.5,
+    "exp_rank": 5,
+    "rewarks": null
+  },
+  {
+    "name": "html",
+    "exp_year": 3.5,
+    "exp_rank": 5,
+    "rewarks": "通常使用に問題なし。thymeleaf用いたコーディングが可能"
+  },
+  {
+    "name": "C#",
+    "exp_year": 2.0,
+    "exp_rank": 4,
+    "rewarks": ""
+  },
+  {
+    "name": "java script",
+    "exp_year": 2.5,
+    "exp_rank": 4,
+    "rewarks": "通常使用に問題なし。"
+  },
+  {
+    "name": "CSS",
+    "exp_year": 2.0,
+    "exp_rank": 4,
+    "rewarks": null
+  },
+  {
+    "name": "scss(sass)",
+    "exp_year": 2.0,
+    "exp_rank": 3,
+    "rewarks": "調べながらであれば、通常業務に問題なし"
+  }
+]

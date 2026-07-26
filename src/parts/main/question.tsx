@@ -1,7 +1,7 @@
 import { useEffect, useState } from 'react'
 import {} from 'react-bootstrap';
 const questionerSrc = '/img/questioner.png';
-const myiconSrc = '/img/myicon.png';
+const myiconSrc = '/img/myicon.jpg';
 
 type QuestionItem = {
   id: number;

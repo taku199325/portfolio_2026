@@ -142,5 +142,23 @@
     "p_language": ["javascript", "html", "C#", "SQL"],
     "server_DB": ["PostgreSQL", "windows"],
     "FW_tool": ["jquery", "asp .net", "SVN", "react", "cursor"]
+  },
+  {
+    "id": 9,
+    "start_date": "2026-05-01",
+    "end_date": "2026-10-31(予定)",
+    "project": "測量外業システム開発支援",
+    "detail": "要件定義書及び既存の商品マニュアルをもとに製造を行なっていく形式で開発<br/>新規画面の開発及び共通処理の標準化、DBのトランザクション処理を実装",
+    "ph1": 1,
+    "ph2": 0,
+    "ph3": 0,
+    "ph4": 1,
+    "ph5": 1,
+    "ph6": 1,
+    "ph7": 0,
+    "ph8": 0,
+    "p_language": ["C#", "SQL"],
+    "server_DB": ["SQLite", "windows"],
+    "FW_tool": ["WPF", "asp .net", "Azure DevOps"]
   }
 ]
